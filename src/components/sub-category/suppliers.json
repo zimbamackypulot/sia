@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_sub_category_suppliers",
+  "info": {
+    "displayName": "Suppliers"
+  },
+  "options": {},
+  "attributes": {
+    "SupplierName": {
+      "type": "string"
+    },
+    "PhoneNumber": {
+      "type": "integer"
+    },
+    "EmailAddress": {
+      "type": "email"
+    },
+    "LicenseNumber": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

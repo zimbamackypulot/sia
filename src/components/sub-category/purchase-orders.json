@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_sub_category_purchase_orders",
+  "info": {
+    "displayName": "Purchase_Orders"
+  },
+  "options": {},
+  "attributes": {
+    "OrderDate": {
+      "type": "datetime"
+    },
+    "TotalAmount": {
+      "type": "integer"
+    },
+    "PaymentStatus": {
+      "type": "enumeration",
+      "enum": [
+        "Pending",
+        "Paid",
+        "Cancelling"
+      ]
+    },
+    "RecievedDate": {
+      "type": "datetime"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_sub_category_repeatable_categories",
+  "info": {
+    "displayName": "repeatable_category"
+  },
+  "options": {},
+  "attributes": {
+    "BrandName": {
+      "type": "string"
+    },
+    "GenericName": {
+      "type": "string"
+    },
+    "DosageForm": {
+      "type": "enumeration",
+      "enum": [
+        "Mg 250",
+        "Mg 350",
+        "Mg 500"
+      ]
+    },
+    "Manufacturer": {
+      "type": "blocks"
+    },
+    "Strength": {
+      "type": "integer"
+    },
+    "medicine_category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::medicine.medicine"
+    },
+    "Stock_Inventory": {
+      "type": "component",
+      "component": "sub-category.stock-inventory",
+      "repeatable": false
+    },
+    "Purchase_Order_Lines": {
+      "type": "component",
+      "component": "sub-category.purchase-order-lines",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_sub_category_purchase_order_lines",
+  "info": {
+    "displayName": "Purchase_Order_Lines"
+  },
+  "options": {},
+  "attributes": {
+    "QuantityOrdered": {
+      "type": "integer"
+    },
+    "UnitPriceAtOrder": {
+      "type": "integer"
+    },
+    "LineTotal": {
+      "type": "decimal"
+    },
+    "ReceiveStatus": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}
